@@ -1,0 +1,232 @@
+:root {
+  color-scheme: light dark;
+  --table: light-dark(#ecdcb6,#12402c);
+  --weave: light-dark(#d9c494,#0d3424);
+  --ink: light-dark(#22301f,#f6eed8);
+  --soft: light-dark(#4d5338,#c5d3ba);
+  --line: light-dark(#b59b60,#3f7658);
+  --card: light-dark(#fffdf5,#f5ecd6);
+  --shade: light-dark(#8d713c66,#04180f99);
+  --serif: "Zilla Slab",Rockwell,Georgia,serif;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 17px/1.5 "Source Sans 3","Segoe UI",sans-serif;
+  overflow-x: clip;
+  background: repeating-linear-gradient(45deg,var(--weave) 0 1px,transparent 1px 4px),repeating-linear-gradient(-45deg,var(--weave) 0 1px,transparent 1px 4px),var(--table);
+}
+
+header,main {
+  max-width: 1000px;
+  margin: auto;
+  padding-inline: max(16px,4vw);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-block: 36px 26px;
+}
+
+h1,h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(38px,6.4vw,60px);
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 20px;
+  color: var(--soft);
+}
+
+header svg {
+  flex: none;
+  overflow: visible;
+  width: clamp(84px,15vw,150px);
+  height: auto;
+}
+
+main {
+  padding-bottom: 56px;
+}
+
+main::before {
+  content: "";
+  display: block;
+  border-top: 2px solid var(--line);
+}
+
+ul {
+  list-style: none;
+  margin: 34px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: clamp(18px,3.4vw,34px);
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  border-radius: 20px;
+  background: var(--card);
+  color: #22261d;
+  box-shadow: 0 2px 0 #0002,0 10px 18px var(--shade);
+  transition: transform .18s,box-shadow .18s;
+}
+
+.card:hover,.card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 2px 0 #0002,0 20px 28px var(--shade);
+}
+
+.inner {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: 1.5px solid var(--c);
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.art {
+  position: relative;
+  background: var(--c);
+  color: #fff8e6;
+}
+
+.art {
+  aspect-ratio: 320/200;
+  display: grid;
+  place-items: center;
+}
+
+.art img {
+  display: block;
+  height: auto;
+  filter: drop-shadow(4px 8px 7px #0007);
+}
+
+.art h2 {
+  margin: 0;
+  font-size: clamp(40px,6vw,58px);
+}
+
+.token {
+  margin: 0;
+  position: absolute;
+  z-index: 1;
+  right: -8px;
+  top: -10px;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font: 700 17px/1.1 "Source Sans 3",sans-serif;
+  background: var(--t);
+  color: #fff;
+  box-shadow: 2px 5px 6px #0006;
+}
+
+.token span {
+  width: 64px;
+}
+
+
+/* Status circles, in Board Game Arena's own phase colors (class = the status in _data/games.yml) */
+.token {
+  --t: #212121;
+}
+
+.public-alpha {
+  --t: #e02ec3;
+}
+
+.beta {
+  --t: #df5e05;
+}
+
+.text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 12px;
+}
+
+h2 {
+  font-size: clamp(25px,3.2vw,31px);
+  margin-bottom: 12px;
+}
+
+.links {
+  margin: auto 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 22px;
+}
+
+.links a,.links span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.links a {
+  color: var(--d);
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.links span {
+  color: #5d5c4e;
+}
+
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media(max-width:620px) {
+  ul {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+
+  .token {
+    right: -6px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover,.card:focus-within {
+    transform: none;
+  }
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Zilla+Slab:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
+</head>
+<body>
+<header>
+  <div>
+    <h1>{{ site.title | escape }}</h1>
+    <p>{{ site.description | escape }}</p>
+  </div>
+  <svg viewBox="0 0 112 112" aria-hidden="true"><g transform="translate(8 6) rotate(-8 50 50)"><path d="M50 6c11 0 18 8 18 18 0 5-2 9-5 12 14 3 30 10 33 19 2 7-4 10-11 10H73c2 10 10 19 14 27 2 5-1 8-6 8H61c-4 0-6-12-11-12s-7 12-11 12H19c-5 0-8-3-6-8 4-8 12-17 14-27H15C8 65 2 62 4 55c3-9 19-16 33-19-3-3-5-7-5-12C32 14 39 6 50 6z" transform="translate(5 8)" fill="var(--shade)"/><path d="M50 6c11 0 18 8 18 18 0 5-2 9-5 12 14 3 30 10 33 19 2 7-4 10-11 10H73c2 10 10 19 14 27 2 5-1 8-6 8H61c-4 0-6-12-11-12s-7 12-11 12H19c-5 0-8-3-6-8 4-8 12-17 14-27H15C8 65 2 62 4 55c3-9 19-16 33-19-3-3-5-7-5-12C32 14 39 6 50 6z" transform="translate(1 4)" fill="#b98410"/><path d="M50 6c11 0 18 8 18 18 0 5-2 9-5 12 14 3 30 10 33 19 2 7-4 10-11 10H73c2 10 10 19 14 27 2 5-1 8-6 8H61c-4 0-6-12-11-12s-7 12-11 12H19c-5 0-8-3-6-8 4-8 12-17 14-27H15C8 65 2 62 4 55c3-9 19-16 33-19-3-3-5-7-5-12C32 14 39 6 50 6z" fill="#f4bd35"/></g></svg>
+</header>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

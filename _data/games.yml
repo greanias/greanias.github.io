@@ -1,20 +1,37 @@
 # One entry per project card, shown in this order.
 # Leave out "bgg" for a game with no BoardGameGeek page.
+# "status" sets the circle's color: Private alpha, Public alpha or Beta.
+# "color" is the card's color and "link_color" a darker version for its links.
+# Leave out "image" to show the game's name on the card instead.
 - name: Fort
   status: Private alpha
   bga: https://boardgamearena.com/gamepanel?game=fort
+  color: "#1f6f73"
+  link_color: "#155a5e"
+  image: /assets/img/fort-box.webp
+  image_width: 68%
   bgg: https://boardgamegeek.com/boardgame/296912/fort
 
 - name: "Yedo: Deluxe Master Set"
   status: Public alpha
   bga: https://boardgamearena.com/gamepanel?game=yedodeluxemaster
+  color: "#a3202f"
+  link_color: "#8c1826"
+  image: /assets/img/yedo-box.webp
+  image_width: 47%
   bgg: https://boardgamegeek.com/boardgame/281466/yedo-deluxe-master-set
 
 - name: Superbloom
   status: Private alpha
   bga: https://boardgamearena.com/gamepanel?game=superbloom
+  color: "#7b3f98"
+  link_color: "#68308a"
+  image: /assets/img/superbloom-card.svg
+  image_width: 50%
   bgg: https://boardgamegeek.com/boardgame/243706/superbloom
 
 - name: Parade
   status: Private alpha
   bga: https://boardgamearena.com/gamepanel?game=paradeday
+  color: "#1c5f9c"
+  link_color: "#164f85"

@@ -1,21 +1,32 @@
 ---
 layout: default
 ---
-<h2>Board game projects</h2>
-
-<ul class="game-cards">
+<ul>
   {% for game in site.data.games %}
-  <li class="game-card">
-    <h3>{{ game.name | escape }}</h3>
-    <p class="game-status"><span>BGA status</span> {{ game.status | escape }}</p>
-    <p class="game-links">
-      <a href="{{ game.bga | escape }}" aria-label="{{ game.name | escape }} on Board Game Arena">Board Game Arena</a>
-      {% if game.bgg %}
-      <a href="{{ game.bgg | escape }}" aria-label="{{ game.name | escape }} on BoardGameGeek">BoardGameGeek</a>
-      {% else %}
-      <span>Not on BoardGameGeek yet</span>
-      {% endif %}
-    </p>
+  <li class="card" style="--c: {{ game.color }}; --d: {{ game.link_color }}">
+    <p class="token {{ game.status | slugify }}"><span>{{ game.status | escape }}</span></p>
+    <div class="inner">
+      <div class="art">
+        {% if game.image %}
+        <img src="{{ game.image | relative_url }}" alt="" style="width: {{ game.image_width }}">
+        {% else %}
+        <h2>{{ game.name | escape }}</h2>
+        {% endif %}
+      </div>
+      <div class="text">
+        {% if game.image %}
+        <h2>{{ game.name | escape }}</h2>
+        {% endif %}
+        <p class="links">
+          <a href="{{ game.bga | escape }}" aria-label="{{ game.name | escape }} on Board Game Arena">Board Game Arena</a>
+          {% if game.bgg %}
+          <a href="{{ game.bgg | escape }}" aria-label="{{ game.name | escape }} on BoardGameGeek">BoardGameGeek</a>
+          {% else %}
+          <span>Not on BoardGameGeek yet</span>
+          {% endif %}
+        </p>
+      </div>
+    </div>
   </li>
   {% endfor %}
 </ul>
