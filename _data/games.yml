@@ -1,0 +1,20 @@
+# One entry per project card, shown in this order.
+# Leave out "bgg" for a game with no BoardGameGeek page.
+- name: Fort
+  status: Private alpha
+  bga: https://boardgamearena.com/gamepanel?game=fort
+  bgg: https://boardgamegeek.com/boardgame/296912/fort
+
+- name: "Yedo: Deluxe Master Set"
+  status: Private alpha
+  bga: https://boardgamearena.com/gamepanel?game=yedodeluxemaster
+  bgg: https://boardgamegeek.com/boardgame/281466/yedo-deluxe-master-set
+
+- name: Superbloom
+  status: Private alpha
+  bga: https://boardgamearena.com/gamepanel?game=superbloom
+  bgg: https://boardgamegeek.com/boardgame/243706/superbloom
+
+- name: Parade
+  status: Private alpha
+  bga: https://boardgamearena.com/gamepanel?game=paradeday

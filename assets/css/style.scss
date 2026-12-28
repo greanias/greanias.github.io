@@ -1,0 +1,61 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.game-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background: #fafafa;
+
+  h3 {
+    margin: 0 0 8px;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.game-status {
+  color: #333;
+
+  span {
+    display: block;
+    color: #666;
+    font-size: 12px;
+  }
+}
+
+.game-links {
+  margin-top: auto !important;
+  padding-top: 12px;
+
+  a,
+  span {
+    display: block;
+    padding: 4px 0;
+  }
+
+  span {
+    color: #666;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  .game-cards {
+    grid-template-columns: 1fr;
+  }
+}

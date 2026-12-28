@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<h2>Board game projects</h2>
+
+<ul class="game-cards">
+  {% for game in site.data.games %}
+  <li class="game-card">
+    <h3>{{ game.name | escape }}</h3>
+    <p class="game-status"><span>BGA status</span> {{ game.status | escape }}</p>
+    <p class="game-links">
+      <a href="{{ game.bga | escape }}" aria-label="{{ game.name | escape }} on Board Game Arena">Board Game Arena</a>
+      {% if game.bgg %}
+      <a href="{{ game.bgg | escape }}" aria-label="{{ game.name | escape }} on BoardGameGeek">BoardGameGeek</a>
+      {% else %}
+      <span>Not on BoardGameGeek yet</span>
+      {% endif %}
+    </p>
+  </li>
+  {% endfor %}
+</ul>
